@@ -150,7 +150,8 @@ class CellController:
             with self._lock:
                 self.stale_replies += 1
                 self._event("stale_ignored", received_request=reply["request"],
-                            expected_request=number, received_product=reply["product"])
+                            expected_request=number, received_product=reply["product"],
+                            received_test=reply["test"], received_index=reply.get("index"))
 
     def inspect(self, product_id, on_motion=None, on_hold=None, image=None):
         """Called after tray seating, robot withdrawal and clamp confirmation.

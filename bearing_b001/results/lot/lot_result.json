@@ -1,0 +1,841 @@
+{
+  "status": "PASS",
+  "RoboDK": "6.0.4.26814",
+  "mode": "SIMULATE",
+  "source": "261204.관통프로젝트.rdk",
+  "source_sha256": "1965108ee64a3029a1c600a49c2a8e8248b13e521ba894d9df6cae304d85aeed",
+  "station": "Bearing_Lot.rdk",
+  "modbus_registers": {
+    "state": 0,
+    "product_number": 0,
+    "result": 0,
+    "arrived": 3,
+    "ok": 1,
+    "ng": 2,
+    "hold": 0,
+    "seal_ng": 1,
+    "vib_ng": 1,
+    "stale_replies": 1,
+    "request_number": 6,
+    "shipped": 1
+  },
+  "events": [
+    {
+      "stage": "infeed",
+      "elapsed_s": 0.078,
+      "product": "B001",
+      "parent": "CON1 Sub",
+      "world_xyz_mm": [
+        -1500.0,
+        -1090.0,
+        148.0
+      ]
+    },
+    {
+      "stage": "CON1 indexed",
+      "elapsed_s": 0.765,
+      "product": "B001",
+      "parent": "B001 datum con1_pick",
+      "world_xyz_mm": [
+        -2250.0,
+        -1090.0,
+        148.0
+      ]
+    },
+    {
+      "stage": "RB1 placed at vision nest",
+      "elapsed_s": 4.406,
+      "product": "B001",
+      "parent": "B001 datum inspection",
+      "world_xyz_mm": [
+        -2060.0,
+        -640.0,
+        380.0
+      ]
+    },
+    {
+      "stage": "RB1 released at handoff",
+      "elapsed_s": 8.219,
+      "product": "B001",
+      "parent": "B001 datum handoff",
+      "world_xyz_mm": [
+        -2440.0,
+        0.0,
+        400.0
+      ]
+    },
+    {
+      "stage": "RB2 placed at rotary gauge",
+      "elapsed_s": 11.609,
+      "product": "B001",
+      "parent": "B001 datum gauge",
+      "world_xyz_mm": [
+        -2060.0,
+        490.0,
+        390.0
+      ]
+    },
+    {
+      "stage": "CON2 indexed accepted B001",
+      "elapsed_s": 17.203,
+      "product": "B001",
+      "parent": "B001 datum con2_pick",
+      "world_xyz_mm": [
+        -600.0,
+        1100.0,
+        366.5
+      ]
+    },
+    {
+      "stage": "RB3 loaded AGV deck",
+      "elapsed_s": 32.656,
+      "product": "B001",
+      "parent": "B001 datum deck",
+      "world_xyz_mm": [
+        430.0,
+        1100.0,
+        535.0
+      ]
+    },
+    {
+      "stage": "B001 traveling on AGV deck",
+      "elapsed_s": 33.859,
+      "product": "B001",
+      "parent": "B001 datum deck",
+      "world_xyz_mm": [
+        2052.283,
+        1100.0,
+        535.0
+      ]
+    },
+    {
+      "stage": "AGV stopped at pallet",
+      "elapsed_s": 36.531,
+      "product": "B001",
+      "parent": "B001 datum deck",
+      "world_xyz_mm": [
+        3035.0,
+        2300.0,
+        535.0
+      ]
+    },
+    {
+      "stage": "RB3 released on original pallet",
+      "elapsed_s": 42.328,
+      "product": "B001",
+      "parent": "B001 datum pallet",
+      "world_xyz_mm": [
+        1940.0,
+        2300.0,
+        190.13
+      ]
+    },
+    {
+      "stage": "infeed",
+      "elapsed_s": 42.453,
+      "product": "B002",
+      "parent": "CON1 Sub",
+      "world_xyz_mm": [
+        -1990.0,
+        -1090.0,
+        148.0
+      ]
+    },
+    {
+      "stage": "CON1 indexed",
+      "elapsed_s": 42.687,
+      "product": "B002",
+      "parent": "B001 datum con1_pick",
+      "world_xyz_mm": [
+        -2250.0,
+        -1090.0,
+        148.0
+      ]
+    },
+    {
+      "stage": "RB1 placed at vision nest",
+      "elapsed_s": 46.25,
+      "product": "B002",
+      "parent": "B001 datum inspection",
+      "world_xyz_mm": [
+        -2060.0,
+        -640.0,
+        380.0
+      ]
+    },
+    {
+      "stage": "optical reject placed",
+      "elapsed_s": 50.672,
+      "product": "B002",
+      "parent": "Seal NG seat",
+      "world_xyz_mm": [
+        -2680.0,
+        -230.0,
+        375.0
+      ]
+    },
+    {
+      "stage": "infeed",
+      "elapsed_s": 50.765,
+      "product": "B003",
+      "parent": "CON1 Sub",
+      "world_xyz_mm": [
+        -1990.0,
+        -1090.0,
+        148.0
+      ]
+    },
+    {
+      "stage": "CON1 indexed",
+      "elapsed_s": 51.0,
+      "product": "B003",
+      "parent": "B001 datum con1_pick",
+      "world_xyz_mm": [
+        -2250.0,
+        -1090.0,
+        148.0
+      ]
+    },
+    {
+      "stage": "RB1 placed at vision nest",
+      "elapsed_s": 54.39,
+      "product": "B003",
+      "parent": "B001 datum inspection",
+      "world_xyz_mm": [
+        -2060.0,
+        -640.0,
+        380.0
+      ]
+    },
+    {
+      "stage": "RB1 released at handoff",
+      "elapsed_s": 58.078,
+      "product": "B003",
+      "parent": "B001 datum handoff",
+      "world_xyz_mm": [
+        -2440.0,
+        0.0,
+        400.0
+      ]
+    },
+    {
+      "stage": "RB2 placed at rotary gauge",
+      "elapsed_s": 61.406,
+      "product": "B003",
+      "parent": "B001 datum gauge",
+      "world_xyz_mm": [
+        -2060.0,
+        490.0,
+        390.0
+      ]
+    },
+    {
+      "stage": "vibration timeout: B003 held on gauge",
+      "elapsed_s": 67.344,
+      "product": "B003",
+      "parent": "B001 datum gauge",
+      "world_xyz_mm": [
+        -2060.0,
+        490.0,
+        390.0
+      ]
+    },
+    {
+      "stage": "B003 retest on same gauge",
+      "elapsed_s": 67.437,
+      "product": "B003",
+      "parent": "B001 datum gauge",
+      "world_xyz_mm": [
+        -2060.0,
+        490.0,
+        390.0
+      ]
+    },
+    {
+      "stage": "vibration reject placed",
+      "elapsed_s": 71.828,
+      "product": "B003",
+      "parent": "Vibration NG seat",
+      "world_xyz_mm": [
+        -2700.0,
+        250.0,
+        385.0
+      ]
+    }
+  ],
+  "inspection_socket": [
+    {
+      "time_s": 0.469,
+      "event": "arrived",
+      "product": "B001"
+    },
+    {
+      "time_s": 5.078,
+      "event": "request",
+      "product": "B001",
+      "test": "seal",
+      "request": 1
+    },
+    {
+      "time_s": 5.078,
+      "event": "result",
+      "product": "B001",
+      "test": "seal",
+      "request": 1,
+      "seal": "PRESENT",
+      "edge_support": 0.569,
+      "blue_coverage": 1.0,
+      "radius_px_at_320": 108
+    },
+    {
+      "time_s": 5.078,
+      "event": "test_engage",
+      "product": "B001"
+    },
+    {
+      "time_s": 12.891,
+      "event": "test_retract",
+      "product": "B001"
+    },
+    {
+      "time_s": 12.891,
+      "event": "request",
+      "product": "B001",
+      "test": "vibration",
+      "request": 2
+    },
+    {
+      "time_s": 12.891,
+      "event": "result",
+      "product": "B001",
+      "test": "vibration",
+      "request": 2,
+      "index": 0.42
+    },
+    {
+      "time_s": 12.891,
+      "event": "release",
+      "product": "B001",
+      "decision": "OK"
+    },
+    {
+      "time_s": 16.313,
+      "event": "placed",
+      "product": "B001",
+      "decision": "OK"
+    },
+    {
+      "time_s": 42.844,
+      "event": "arrived",
+      "product": "B002"
+    },
+    {
+      "time_s": 46.891,
+      "event": "request",
+      "product": "B002",
+      "test": "seal",
+      "request": 3
+    },
+    {
+      "time_s": 46.891,
+      "event": "result",
+      "product": "B002",
+      "test": "seal",
+      "request": 3,
+      "seal": "MISSING",
+      "edge_support": 0.569,
+      "blue_coverage": 0.0,
+      "radius_px_at_320": 108
+    },
+    {
+      "time_s": 46.891,
+      "event": "release",
+      "product": "B002",
+      "decision": "SEAL_NG"
+    },
+    {
+      "time_s": 51.063,
+      "event": "placed",
+      "product": "B002",
+      "decision": "SEAL_NG"
+    },
+    {
+      "time_s": 51.156,
+      "event": "arrived",
+      "product": "B003"
+    },
+    {
+      "time_s": 55.031,
+      "event": "request",
+      "product": "B003",
+      "test": "seal",
+      "request": 4
+    },
+    {
+      "time_s": 55.031,
+      "event": "result",
+      "product": "B003",
+      "test": "seal",
+      "request": 4,
+      "seal": "PRESENT",
+      "edge_support": 0.569,
+      "blue_coverage": 1.0,
+      "radius_px_at_320": 108
+    },
+    {
+      "time_s": 55.031,
+      "event": "test_engage",
+      "product": "B003"
+    },
+    {
+      "time_s": 62.703,
+      "event": "test_retract",
+      "product": "B003"
+    },
+    {
+      "time_s": 62.703,
+      "event": "request",
+      "product": "B003",
+      "test": "vibration",
+      "request": 5
+    },
+    {
+      "time_s": 67.719,
+      "event": "hold",
+      "product": "B003",
+      "reason": "vibration response timeout",
+      "snapshot": {
+        "state": "HOLD",
+        "product": "B003",
+        "result": "PENDING",
+        "arrived": 3,
+        "ok": 1,
+        "ng": 1,
+        "hold": 1,
+        "seal_ng": 1,
+        "vib_ng": 0,
+        "stale_replies": 0,
+        "request_number": 5
+      }
+    },
+    {
+      "time_s": 67.828,
+      "event": "retry_approved",
+      "product": "B003"
+    },
+    {
+      "time_s": 67.828,
+      "event": "test_engage",
+      "product": "B003"
+    },
+    {
+      "time_s": 68.672,
+      "event": "test_retract",
+      "product": "B003"
+    },
+    {
+      "time_s": 68.672,
+      "event": "request",
+      "product": "B003",
+      "test": "vibration",
+      "request": 6
+    },
+    {
+      "time_s": 68.672,
+      "event": "stale_ignored",
+      "product": "B003",
+      "received_request": 5,
+      "expected_request": 6,
+      "received_product": "B003",
+      "received_test": "vibration",
+      "received_index": 0.42
+    },
+    {
+      "time_s": 68.672,
+      "event": "result",
+      "product": "B003",
+      "test": "vibration",
+      "request": 6,
+      "index": 1.34
+    },
+    {
+      "time_s": 68.672,
+      "event": "release",
+      "product": "B003",
+      "decision": "VIB_NG"
+    },
+    {
+      "time_s": 72.219,
+      "event": "placed",
+      "product": "B003",
+      "decision": "VIB_NG"
+    }
+  ],
+  "arm_motion": {
+    "RB1": {
+      "joint_samples": 554,
+      "pair_tests": 47240,
+      "product_pair_tests": 3623,
+      "transfers": [
+        {
+          "part": "B001",
+          "from": "B001 datum con1_pick",
+          "to": "B001 datum inspection",
+          "release_error_mm": 5.684341886080802e-14,
+          "release_error_deg": 0.0
+        },
+        {
+          "part": "B001",
+          "from": "B001 datum inspection",
+          "to": "B001 datum handoff",
+          "release_error_mm": 4.861168194791924e-13,
+          "release_error_deg": 0.0
+        },
+        {
+          "part": "B002",
+          "from": "B001 datum con1_pick",
+          "to": "B001 datum inspection",
+          "release_error_mm": 5.684341886080802e-14,
+          "release_error_deg": 0.0
+        },
+        {
+          "part": "B002",
+          "from": "B001 datum inspection",
+          "to": "Seal NG seat",
+          "release_error_mm": 1.4210854715202004e-13,
+          "release_error_deg": 1.2074182697257333e-06
+        },
+        {
+          "part": "B003",
+          "from": "B001 datum con1_pick",
+          "to": "B001 datum inspection",
+          "release_error_mm": 5.684341886080802e-14,
+          "release_error_deg": 0.0
+        },
+        {
+          "part": "B003",
+          "from": "B001 datum inspection",
+          "to": "B001 datum handoff",
+          "release_error_mm": 4.861168194791924e-13,
+          "release_error_deg": 0.0
+        }
+      ],
+      "seating_contacts": [
+        "B001 vision nest",
+        "B001 handoff table",
+        "B001 vision nest",
+        "Seal NG stand",
+        "B001 vision nest",
+        "B001 handoff table"
+      ]
+    },
+    "RB2": {
+      "joint_samples": 351,
+      "pair_tests": 29692,
+      "product_pair_tests": 2288,
+      "transfers": [
+        {
+          "part": "B001",
+          "from": "B001 datum handoff",
+          "to": "B001 datum gauge",
+          "release_error_mm": 6.653351596650979e-13,
+          "release_error_deg": 1.7075472925031877e-06
+        },
+        {
+          "part": "B001",
+          "from": "B001 datum gauge",
+          "to": "B001 datum con2_load",
+          "release_error_mm": 5.684341886080802e-14,
+          "release_error_deg": 2.091309789151873e-06
+        },
+        {
+          "part": "B003",
+          "from": "B001 datum handoff",
+          "to": "B001 datum gauge",
+          "release_error_mm": 6.653351596650979e-13,
+          "release_error_deg": 1.7075472925031877e-06
+        },
+        {
+          "part": "B003",
+          "from": "B001 datum gauge",
+          "to": "Vibration NG seat",
+          "release_error_mm": 3.4693117685644956e-13,
+          "release_error_deg": 1.7075472925031877e-06
+        }
+      ],
+      "seating_contacts": [
+        "B001 rotary gauge body",
+        "CON2",
+        "B001 rotary gauge body",
+        "Vibration NG stand"
+      ]
+    },
+    "RB3": {
+      "joint_samples": 431,
+      "pair_tests": 36275,
+      "product_pair_tests": 2771,
+      "transfers": [
+        {
+          "part": "B001",
+          "from": "B001 datum con2_pick",
+          "to": "B001 datum deck",
+          "release_error_mm": 2.8421709430404007e-13,
+          "release_error_deg": 2.091309789151873e-06
+        },
+        {
+          "part": "B001",
+          "from": "B001 datum deck",
+          "to": "B001 datum pallet",
+          "release_error_mm": 4.547473508864641e-13,
+          "release_error_deg": 2.091309789151873e-06
+        }
+      ],
+      "seating_contacts": [
+        "B001 AGV loading shelf",
+        "Pallet"
+      ]
+    }
+  },
+  "transport_motion": [
+    {
+      "device": "CON1",
+      "steps": 25,
+      "distance_mm": 750.0,
+      "product": "B001",
+      "moving_products": [
+        "B001",
+        "B002",
+        "B003"
+      ],
+      "axis_end_mm": -750.0,
+      "max_follow_error_mm": 0.0
+    },
+    {
+      "device": "CON2",
+      "steps": 56,
+      "distance_mm": 1660.0,
+      "product": "B001",
+      "moving_products": [
+        "B001"
+      ],
+      "axis_end_mm": 1660.0,
+      "max_follow_error_mm": 0.0
+    },
+    {
+      "device": "AGV1",
+      "origin": "standby",
+      "destination": "load",
+      "steps": 166,
+      "distance_mm": 9075.0,
+      "rotation_deg": 180.0,
+      "collision_pair_tests": 2656,
+      "max_follow_error_mm": 0.0
+    },
+    {
+      "device": "AGV1",
+      "origin": "load",
+      "destination": "pack",
+      "steps": 97,
+      "distance_mm": 4565.0,
+      "rotation_deg": 180.0,
+      "collision_pair_tests": 1940,
+      "max_follow_error_mm": 0.0
+    },
+    {
+      "device": "CON1",
+      "steps": 9,
+      "distance_mm": 260.0,
+      "product": "B002",
+      "moving_products": [
+        "B002",
+        "B003"
+      ],
+      "axis_end_mm": -1010.0,
+      "max_follow_error_mm": 0.0
+    },
+    {
+      "device": "CON1",
+      "steps": 9,
+      "distance_mm": 260.0,
+      "product": "B003",
+      "moving_products": [
+        "B003"
+      ],
+      "axis_end_mm": -1270.0,
+      "max_follow_error_mm": 0.0
+    }
+  ],
+  "final_collision_pairs": [],
+  "products": {
+    "B001": {
+      "decision": "OK",
+      "optical": {
+        "seal": "PRESENT",
+        "edge_support": 0.569,
+        "blue_coverage": 1.0,
+        "radius_px_at_320": 108,
+        "product": "B001",
+        "exposures": 1,
+        "passed": true,
+        "source": "RoboDK calibrated fixture view",
+        "raw_image": "B001_lens.png",
+        "image": "B001_seal.png"
+      },
+      "vibration": {
+        "source": "simulated",
+        "product": "B001",
+        "index": 0.42,
+        "threshold": 1.0,
+        "passed": true,
+        "spindle_degrees": 360
+      },
+      "rotation_attempts": 1,
+      "destination": {
+        "position_error_mm": 0.0,
+        "rotation_error_deg": 0.0,
+        "pallet": "Pallet",
+        "world_xyz_mm": [
+          1940.0,
+          2300.0,
+          190.13
+        ],
+        "pallet_local_xyz_mm": [
+          410.0,
+          130.0,
+          0.13
+        ]
+      },
+      "modbus_after_placement": {
+        "state": 0,
+        "product_number": 0,
+        "result": 0,
+        "arrived": 1,
+        "ok": 1,
+        "ng": 0,
+        "hold": 0,
+        "seal_ng": 0,
+        "vib_ng": 0,
+        "stale_replies": 0,
+        "request_number": 2,
+        "shipped": 1
+      }
+    },
+    "B002": {
+      "decision": "SEAL_NG",
+      "optical": {
+        "seal": "MISSING",
+        "edge_support": 0.569,
+        "blue_coverage": 0.0,
+        "radius_px_at_320": 108,
+        "product": "B002",
+        "exposures": 1,
+        "passed": false,
+        "source": "RoboDK calibrated fixture view",
+        "raw_image": "B002_lens.png",
+        "image": "B002_seal.png"
+      },
+      "vibration": null,
+      "rotation_attempts": 0,
+      "destination": {
+        "position_error_mm": 0.0,
+        "rotation_error_deg": 0.0,
+        "parent": "Seal NG seat",
+        "world_xyz_mm": [
+          -2680.0,
+          -230.0,
+          375.0
+        ]
+      },
+      "modbus_after_placement": {
+        "state": 0,
+        "product_number": 0,
+        "result": 0,
+        "arrived": 2,
+        "ok": 1,
+        "ng": 1,
+        "hold": 0,
+        "seal_ng": 1,
+        "vib_ng": 0,
+        "stale_replies": 0,
+        "request_number": 3,
+        "shipped": 1
+      }
+    },
+    "B003": {
+      "decision": "VIB_NG",
+      "optical": {
+        "seal": "PRESENT",
+        "edge_support": 0.569,
+        "blue_coverage": 1.0,
+        "radius_px_at_320": 108,
+        "product": "B003",
+        "exposures": 1,
+        "passed": true,
+        "source": "RoboDK calibrated fixture view",
+        "raw_image": "B003_lens.png",
+        "image": "B003_seal.png"
+      },
+      "vibration": {
+        "source": "simulated",
+        "product": "B003",
+        "index": 1.34,
+        "threshold": 1.0,
+        "passed": false,
+        "spindle_degrees": 360
+      },
+      "rotation_attempts": 2,
+      "destination": {
+        "position_error_mm": 0.0,
+        "rotation_error_deg": 0.0,
+        "parent": "Vibration NG seat",
+        "world_xyz_mm": [
+          -2700.0,
+          250.0,
+          385.0
+        ]
+      },
+      "modbus_after_placement": {
+        "state": 0,
+        "product_number": 0,
+        "result": 0,
+        "arrived": 3,
+        "ok": 1,
+        "ng": 2,
+        "hold": 0,
+        "seal_ng": 1,
+        "vib_ng": 1,
+        "stale_replies": 1,
+        "request_number": 6,
+        "shipped": 1
+      }
+    }
+  },
+  "holds": [
+    {
+      "product": "B003",
+      "reason": "vibration response timeout",
+      "wait_s": 5.016,
+      "parent": "B001 datum gauge",
+      "request": 5,
+      "seat": {
+        "position_error_mm": 0.0,
+        "rotation_error_deg": 0.0
+      },
+      "modbus_registers": {
+        "state": 4,
+        "product_number": 3,
+        "result": 0,
+        "arrived": 3,
+        "ok": 1,
+        "ng": 1,
+        "hold": 1,
+        "seal_ng": 1,
+        "vib_ng": 0,
+        "stale_replies": 0,
+        "request_number": 5,
+        "shipped": 1
+      }
+    }
+  ],
+  "retry_approval": "automatic Modbus coil 0"
+}
