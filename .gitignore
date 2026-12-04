@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+Thumbs.db
+~$*
+
+# Local course materials and earlier station outputs
+/Python_code/
+/2026-12-04__16기_1204_임베디드로봇_PJT11_Day1.pdf
+/베어링_최종검사_셀_RoboDK_시나리오.docx
+/베어링셀_실행.cmd
+/bearing_cell/Bearing_QC.rdk
+/bearing_cell/Start_Cell.py
+/bearing_cell/launch_cell.ps1
+
+# Spare models outside the educational cell
+/Models/Room.stl
+/Models/Pallet-1200x800mm-Transverse.sld
+/Models/Conveyor-Belt-Wide-2m.robot
+/Models/Box-12x7in-Closed.sld

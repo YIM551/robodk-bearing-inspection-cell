@@ -1,0 +1,3492 @@
+{
+  "status": "PASS",
+  "RoboDK": "6.0.4.26814",
+  "license": "Educational (Multicampus)",
+  "station": "Bearing_QC_Edu.rdk",
+  "API_port": 20632,
+  "run_mode": "SIMULATE",
+  "retry": "external Modbus coil 0",
+  "inputs": {
+    "seal": "OpenCV on RoboDK-rendered scene",
+    "vibration": "simulated unitless index"
+  },
+  "counts": {
+    "state": "IDLE",
+    "product": null,
+    "result": "PENDING",
+    "arrived": 3,
+    "ok": 1,
+    "ng": 2,
+    "hold": 0,
+    "seal_ng": 1,
+    "vib_ng": 1,
+    "stale_replies": 1,
+    "request_number": 6,
+    "transport_state": "DELIVERED",
+    "transport_product": "B001",
+    "transport_request": 1,
+    "transport_requests": 1,
+    "transport_completed": 1,
+    "location": "PACK",
+    "docked": false,
+    "loaded": true,
+    "departure_permitted": false
+  },
+  "verified_locations": {
+    "B001": {
+      "verdict": "OK",
+      "destination": "PACK / LD-250",
+      "parent": "LD-250 tray seat",
+      "xyz_mm": [
+        -2260.0,
+        180.0,
+        700.0
+      ]
+    },
+    "B002": {
+      "verdict": "SEAL_NG",
+      "destination": "NG 01",
+      "parent": "NG 01 dock",
+      "xyz_mm": [
+        110.0,
+        515.0,
+        700.0
+      ]
+    },
+    "B003": {
+      "verdict": "VIB_NG",
+      "destination": "NG 02",
+      "parent": "NG 02 dock",
+      "xyz_mm": [
+        -150.0,
+        500.0,
+        700.0
+      ]
+    }
+  },
+  "modbus_feedback": {
+    "state": 0,
+    "product_number": 0,
+    "result": 0,
+    "arrived": 3,
+    "ok": 1,
+    "ng": 2,
+    "hold": 0,
+    "seal_ng": 1,
+    "vib_ng": 1,
+    "stale_replies": 1,
+    "request_number": 6,
+    "transport_state": 7,
+    "transport_product_number": 1,
+    "transport_request": 1,
+    "transport_requests": 1,
+    "transport_completed": 1,
+    "location": 4,
+    "docked": 0,
+    "loaded": 1,
+    "departure_permitted": 0,
+    "B001_result": 1,
+    "B002_result": 2,
+    "B003_result": 3
+  },
+  "inspection_seconds": {
+    "B001": 4.797,
+    "B002": 4.078,
+    "B003": 10.922
+  },
+  "shipment_seconds": 9.485,
+  "B003_timeout_seconds": 5.0,
+  "holds": [
+    {
+      "state": "HOLD",
+      "product": "B003",
+      "result": "PENDING",
+      "arrived": 3,
+      "ok": 1,
+      "ng": 1,
+      "hold": 1,
+      "seal_ng": 1,
+      "vib_ng": 0,
+      "stale_replies": 0,
+      "request_number": 5,
+      "transport_state": "DELIVERED",
+      "transport_product": "B001",
+      "transport_request": 1,
+      "transport_requests": 1,
+      "transport_completed": 1,
+      "location": "PACK",
+      "docked": false,
+      "loaded": true,
+      "departure_permitted": false
+    }
+  ],
+  "collision_checks": {
+    "move_tests": 49,
+    "pose_tests": 299,
+    "joint_step_deg": 2.0,
+    "linear_step_mm": 5.0,
+    "configured_pairs": 237,
+    "enabled_pairs": 233,
+    "active_pairs": [
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "VGC10",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "B001",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "Perimeter guard",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "Measuring spindle",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "B003",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "Workstation supports",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "Gauge body",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "Tray clamp",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "OK 01 stand",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "Camera housing",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "Vibration probe",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "Arrival sensor",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "Omron LD-250",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "Omron LD-250",
+          4
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "Infeed conveyor",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "NG 02 stand",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "B002",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "B001",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "Perimeter guard",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "Measuring spindle",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "B003",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "Workstation supports",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "Gauge body",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "Tray clamp",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "OK 01 stand",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "Camera housing",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "Vibration probe",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "Arrival sensor",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "Omron LD-250",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "Omron LD-250",
+          4
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "Infeed conveyor",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "NG 02 stand",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "NG 01 stand",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "VGC10",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "Perimeter guard",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "Measuring spindle",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "B003",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "Workstation supports",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "Gauge body",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "Tray clamp",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "OK 01 stand",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "Camera housing",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "Vibration probe",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "Arrival sensor",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "Omron LD-250",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "Omron LD-250",
+          4
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "Infeed conveyor",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "NG 02 stand",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "NG 01 stand",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "B001",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "Perimeter guard",
+          0
+        ],
+        [
+          "B003",
+          0
+        ]
+      ],
+      [
+        [
+          "Perimeter guard",
+          0
+        ],
+        [
+          "Omron LD-250",
+          4
+        ]
+      ],
+      [
+        [
+          "Perimeter guard",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "Perimeter guard",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "Perimeter guard",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "Perimeter guard",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "Perimeter guard",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "Perimeter guard",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "Perimeter guard",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "Perimeter guard",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "Measuring spindle",
+          0
+        ],
+        [
+          "B003",
+          0
+        ]
+      ],
+      [
+        [
+          "Measuring spindle",
+          0
+        ],
+        [
+          "Omron LD-250",
+          4
+        ]
+      ],
+      [
+        [
+          "Measuring spindle",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "Measuring spindle",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "Measuring spindle",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "Measuring spindle",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "Measuring spindle",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "Measuring spindle",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "Measuring spindle",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "Measuring spindle",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "Workstation supports",
+          0
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "Gauge body",
+          0
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "Tray clamp",
+          0
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "OK 01 stand",
+          0
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "Camera housing",
+          0
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "Vibration probe",
+          0
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "Arrival sensor",
+          0
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "Omron LD-250",
+          0
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "Omron LD-250",
+          4
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "Infeed conveyor",
+          0
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "NG 01 stand",
+          0
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "B003",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "Workstation supports",
+          0
+        ],
+        [
+          "Omron LD-250",
+          4
+        ]
+      ],
+      [
+        [
+          "Workstation supports",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "Workstation supports",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "Workstation supports",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "Workstation supports",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "Workstation supports",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "Workstation supports",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "Workstation supports",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "Gauge body",
+          0
+        ],
+        [
+          "Omron LD-250",
+          4
+        ]
+      ],
+      [
+        [
+          "Gauge body",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "Gauge body",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "Gauge body",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "Gauge body",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "Gauge body",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "Gauge body",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "Gauge body",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "Gauge body",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "Tray clamp",
+          0
+        ],
+        [
+          "Omron LD-250",
+          4
+        ]
+      ],
+      [
+        [
+          "Tray clamp",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "Tray clamp",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "Tray clamp",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "Tray clamp",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "Tray clamp",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "Tray clamp",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "Tray clamp",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "Tray clamp",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "OK 01 stand",
+          0
+        ],
+        [
+          "Omron LD-250",
+          4
+        ]
+      ],
+      [
+        [
+          "OK 01 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "OK 01 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "OK 01 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "OK 01 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "OK 01 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "OK 01 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "OK 01 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "OK 01 stand",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "Camera housing",
+          0
+        ],
+        [
+          "Omron LD-250",
+          4
+        ]
+      ],
+      [
+        [
+          "Camera housing",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "Camera housing",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "Camera housing",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "Camera housing",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "Camera housing",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "Camera housing",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "Camera housing",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "Camera housing",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "Vibration probe",
+          0
+        ],
+        [
+          "Omron LD-250",
+          4
+        ]
+      ],
+      [
+        [
+          "Vibration probe",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "Vibration probe",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "Vibration probe",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "Vibration probe",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "Vibration probe",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "Vibration probe",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "Vibration probe",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "Vibration probe",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "Arrival sensor",
+          0
+        ],
+        [
+          "Omron LD-250",
+          4
+        ]
+      ],
+      [
+        [
+          "Arrival sensor",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "Arrival sensor",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "Arrival sensor",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "Arrival sensor",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "Arrival sensor",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "Arrival sensor",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "Arrival sensor",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "Arrival sensor",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          4
+        ],
+        [
+          "Infeed conveyor",
+          0
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          4
+        ],
+        [
+          "NG 02 stand",
+          0
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          4
+        ],
+        [
+          "NG 01 stand",
+          0
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          4
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          4
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          4
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          4
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          4
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          4
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "Omron LD-250",
+          4
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "Infeed conveyor",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "Infeed conveyor",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "Infeed conveyor",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "Infeed conveyor",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "Infeed conveyor",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "Infeed conveyor",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "Infeed conveyor",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "Infeed conveyor",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "NG 02 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "NG 02 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "NG 02 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "NG 02 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "NG 02 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "NG 02 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "NG 02 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "NG 02 stand",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "NG 01 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          0
+        ]
+      ],
+      [
+        [
+          "NG 01 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          1
+        ]
+      ],
+      [
+        [
+          "NG 01 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "NG 01 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "NG 01 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "NG 01 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "NG 01 stand",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "NG 01 stand",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          0
+        ],
+        [
+          "RB5-850",
+          2
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          0
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          0
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          0
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          0
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          0
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          1
+        ],
+        [
+          "RB5-850",
+          3
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          1
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          1
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          1
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          1
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          2
+        ],
+        [
+          "RB5-850",
+          4
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          2
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          2
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          2
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          3
+        ],
+        [
+          "RB5-850",
+          5
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          3
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          3
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          4
+        ],
+        [
+          "RB5-850",
+          6
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          4
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          5
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ],
+      [
+        [
+          "RB5-850",
+          6
+        ],
+        [
+          "LD-250 single-tray deck",
+          0
+        ]
+      ]
+    ],
+    "missing_active_pairs": [],
+    "fixed_mounts": [
+      {
+        "pair": [
+          [
+            "Workstation supports",
+            0
+          ],
+          [
+            "RB5-850",
+            0
+          ]
+        ],
+        "reason": "RB5 base bolted to pedestal"
+      }
+    ],
+    "intended_current_contacts": {
+      "B001": [
+        [
+          [
+            "B001",
+            0
+          ],
+          [
+            "LD-250 single-tray deck",
+            0
+          ]
+        ]
+      ],
+      "B002": [
+        [
+          [
+            "B002",
+            0
+          ],
+          [
+            "NG 01 stand",
+            0
+          ]
+        ]
+      ],
+      "B003": [
+        [
+          [
+            "B003",
+            0
+          ],
+          [
+            "NG 02 stand",
+            0
+          ]
+        ]
+      ]
+    },
+    "issues": []
+  },
+  "interlock_tests": [
+    {
+      "test": "loading while undocked",
+      "result": "blocked",
+      "reason": "Mobile dock not ready for loading"
+    },
+    {
+      "test": "departure without clearance signal",
+      "result": "blocked",
+      "reason": "Departure requires a stopped docked LD-250 and cleared robot arm"
+    }
+  ],
+  "handoff_trace": [
+    {
+      "stage": "request issued; docking confirmation withheld",
+      "time_s": 5.375,
+      "arm_clear": true,
+      "mobile_stopped": true,
+      "mobile_joints": [
+        -1675.0,
+        180.0,
+        0.0,
+        0.0
+      ],
+      "payloads": [],
+      "tray_xyz_mm": [
+        360.0,
+        380.0,
+        700.0
+      ],
+      "telemetry": {
+        "state": "IDLE",
+        "product": null,
+        "result": "PENDING",
+        "arrived": 1,
+        "ok": 1,
+        "ng": 0,
+        "hold": 0,
+        "seal_ng": 0,
+        "vib_ng": 0,
+        "stale_replies": 0,
+        "request_number": 2,
+        "transport_state": "DOCKING",
+        "transport_product": "B001",
+        "transport_request": 1,
+        "transport_requests": 1,
+        "transport_completed": 0,
+        "location": "STANDBY",
+        "docked": false,
+        "loaded": false,
+        "departure_permitted": false
+      }
+    },
+    {
+      "stage": "vehicle stationary and deck empty",
+      "time_s": 8.156,
+      "arm_clear": true,
+      "mobile_stopped": true,
+      "mobile_joints": [
+        -915.0,
+        180.0,
+        0.0,
+        0.0
+      ],
+      "payloads": [],
+      "tray_xyz_mm": [
+        360.0,
+        380.0,
+        700.0
+      ],
+      "telemetry": {
+        "state": "IDLE",
+        "product": null,
+        "result": "PENDING",
+        "arrived": 1,
+        "ok": 1,
+        "ng": 0,
+        "hold": 0,
+        "seal_ng": 0,
+        "vib_ng": 0,
+        "stale_replies": 0,
+        "request_number": 2,
+        "transport_state": "DOCKED",
+        "transport_product": "B001",
+        "transport_request": 1,
+        "transport_requests": 1,
+        "transport_completed": 0,
+        "location": "DOCK",
+        "docked": true,
+        "loaded": false,
+        "departure_permitted": false
+      }
+    },
+    {
+      "stage": "tray seated and gripper clear",
+      "time_s": 10.797,
+      "arm_clear": true,
+      "mobile_stopped": true,
+      "mobile_joints": [
+        -915.0,
+        180.0,
+        0.0,
+        0.0
+      ],
+      "payloads": [
+        "B001"
+      ],
+      "tray_xyz_mm": [
+        -575.0,
+        180.0,
+        700.0
+      ],
+      "telemetry": {
+        "state": "IDLE",
+        "product": null,
+        "result": "PENDING",
+        "arrived": 1,
+        "ok": 1,
+        "ng": 0,
+        "hold": 0,
+        "seal_ng": 0,
+        "vib_ng": 0,
+        "stale_replies": 0,
+        "request_number": 2,
+        "transport_state": "LOADED",
+        "transport_product": "B001",
+        "transport_request": 1,
+        "transport_requests": 1,
+        "transport_completed": 0,
+        "location": "DOCK",
+        "docked": true,
+        "loaded": true,
+        "departure_permitted": false
+      }
+    },
+    {
+      "stage": "B001 stopped on vehicle at packing",
+      "time_s": 14.86,
+      "arm_clear": true,
+      "mobile_stopped": true,
+      "mobile_joints": [
+        -2600.0,
+        180.0,
+        0.0,
+        0.0
+      ],
+      "payloads": [
+        "B001"
+      ],
+      "tray_xyz_mm": [
+        -2260.0,
+        180.0,
+        700.0
+      ],
+      "telemetry": {
+        "state": "IDLE",
+        "product": null,
+        "result": "PENDING",
+        "arrived": 1,
+        "ok": 1,
+        "ng": 0,
+        "hold": 0,
+        "seal_ng": 0,
+        "vib_ng": 0,
+        "stale_replies": 0,
+        "request_number": 2,
+        "transport_state": "DELIVERED",
+        "transport_product": "B001",
+        "transport_request": 1,
+        "transport_requests": 1,
+        "transport_completed": 1,
+        "location": "PACK",
+        "docked": false,
+        "loaded": true,
+        "departure_permitted": false
+      }
+    }
+  ],
+  "mobile_path": {
+    "step_mm": 20,
+    "samples": [
+      [
+        "docking",
+        -1655.0
+      ],
+      [
+        "docking",
+        -1635.0
+      ],
+      [
+        "docking",
+        -1615.0
+      ],
+      [
+        "docking",
+        -1595.0
+      ],
+      [
+        "docking",
+        -1575.0
+      ],
+      [
+        "docking",
+        -1555.0
+      ],
+      [
+        "docking",
+        -1535.0
+      ],
+      [
+        "docking",
+        -1515.0
+      ],
+      [
+        "docking",
+        -1495.0
+      ],
+      [
+        "docking",
+        -1475.0
+      ],
+      [
+        "docking",
+        -1455.0
+      ],
+      [
+        "docking",
+        -1435.0
+      ],
+      [
+        "docking",
+        -1415.0
+      ],
+      [
+        "docking",
+        -1395.0
+      ],
+      [
+        "docking",
+        -1375.0
+      ],
+      [
+        "docking",
+        -1355.0
+      ],
+      [
+        "docking",
+        -1335.0
+      ],
+      [
+        "docking",
+        -1315.0
+      ],
+      [
+        "docking",
+        -1295.0
+      ],
+      [
+        "docking",
+        -1275.0
+      ],
+      [
+        "docking",
+        -1255.0
+      ],
+      [
+        "docking",
+        -1235.0
+      ],
+      [
+        "docking",
+        -1215.0
+      ],
+      [
+        "docking",
+        -1195.0
+      ],
+      [
+        "docking",
+        -1175.0
+      ],
+      [
+        "docking",
+        -1155.0
+      ],
+      [
+        "docking",
+        -1135.0
+      ],
+      [
+        "docking",
+        -1115.0
+      ],
+      [
+        "docking",
+        -1095.0
+      ],
+      [
+        "docking",
+        -1075.0
+      ],
+      [
+        "docking",
+        -1055.0
+      ],
+      [
+        "docking",
+        -1035.0
+      ],
+      [
+        "docking",
+        -1015.0
+      ],
+      [
+        "docking",
+        -995.0
+      ],
+      [
+        "docking",
+        -975.0
+      ],
+      [
+        "docking",
+        -955.0
+      ],
+      [
+        "docking",
+        -935.0
+      ],
+      [
+        "docking",
+        -915.0
+      ],
+      [
+        "packing",
+        -934.82
+      ],
+      [
+        "packing",
+        -954.65
+      ],
+      [
+        "packing",
+        -974.47
+      ],
+      [
+        "packing",
+        -994.29
+      ],
+      [
+        "packing",
+        -1014.12
+      ],
+      [
+        "packing",
+        -1033.94
+      ],
+      [
+        "packing",
+        -1053.76
+      ],
+      [
+        "packing",
+        -1073.59
+      ],
+      [
+        "packing",
+        -1093.41
+      ],
+      [
+        "packing",
+        -1113.24
+      ],
+      [
+        "packing",
+        -1133.06
+      ],
+      [
+        "packing",
+        -1152.88
+      ],
+      [
+        "packing",
+        -1172.71
+      ],
+      [
+        "packing",
+        -1192.53
+      ],
+      [
+        "packing",
+        -1212.35
+      ],
+      [
+        "packing",
+        -1232.18
+      ],
+      [
+        "packing",
+        -1252.0
+      ],
+      [
+        "packing",
+        -1271.82
+      ],
+      [
+        "packing",
+        -1291.65
+      ],
+      [
+        "packing",
+        -1311.47
+      ],
+      [
+        "packing",
+        -1331.29
+      ],
+      [
+        "packing",
+        -1351.12
+      ],
+      [
+        "packing",
+        -1370.94
+      ],
+      [
+        "packing",
+        -1390.76
+      ],
+      [
+        "packing",
+        -1410.59
+      ],
+      [
+        "packing",
+        -1430.41
+      ],
+      [
+        "packing",
+        -1450.24
+      ],
+      [
+        "packing",
+        -1470.06
+      ],
+      [
+        "packing",
+        -1489.88
+      ],
+      [
+        "packing",
+        -1509.71
+      ],
+      [
+        "packing",
+        -1529.53
+      ],
+      [
+        "packing",
+        -1549.35
+      ],
+      [
+        "packing",
+        -1569.18
+      ],
+      [
+        "packing",
+        -1589.0
+      ],
+      [
+        "packing",
+        -1608.82
+      ],
+      [
+        "packing",
+        -1628.65
+      ],
+      [
+        "packing",
+        -1648.47
+      ],
+      [
+        "packing",
+        -1668.29
+      ],
+      [
+        "packing",
+        -1688.12
+      ],
+      [
+        "packing",
+        -1707.94
+      ],
+      [
+        "packing",
+        -1727.76
+      ],
+      [
+        "packing",
+        -1747.59
+      ],
+      [
+        "packing",
+        -1767.41
+      ],
+      [
+        "packing",
+        -1787.24
+      ],
+      [
+        "packing",
+        -1807.06
+      ],
+      [
+        "packing",
+        -1826.88
+      ],
+      [
+        "packing",
+        -1846.71
+      ],
+      [
+        "packing",
+        -1866.53
+      ],
+      [
+        "packing",
+        -1886.35
+      ],
+      [
+        "packing",
+        -1906.18
+      ],
+      [
+        "packing",
+        -1926.0
+      ],
+      [
+        "packing",
+        -1945.82
+      ],
+      [
+        "packing",
+        -1965.65
+      ],
+      [
+        "packing",
+        -1985.47
+      ],
+      [
+        "packing",
+        -2005.29
+      ],
+      [
+        "packing",
+        -2025.12
+      ],
+      [
+        "packing",
+        -2044.94
+      ],
+      [
+        "packing",
+        -2064.76
+      ],
+      [
+        "packing",
+        -2084.59
+      ],
+      [
+        "packing",
+        -2104.41
+      ],
+      [
+        "packing",
+        -2124.24
+      ],
+      [
+        "packing",
+        -2144.06
+      ],
+      [
+        "packing",
+        -2163.88
+      ],
+      [
+        "packing",
+        -2183.71
+      ],
+      [
+        "packing",
+        -2203.53
+      ],
+      [
+        "packing",
+        -2223.35
+      ],
+      [
+        "packing",
+        -2243.18
+      ],
+      [
+        "packing",
+        -2263.0
+      ],
+      [
+        "packing",
+        -2282.82
+      ],
+      [
+        "packing",
+        -2302.65
+      ],
+      [
+        "packing",
+        -2322.47
+      ],
+      [
+        "packing",
+        -2342.29
+      ],
+      [
+        "packing",
+        -2362.12
+      ],
+      [
+        "packing",
+        -2381.94
+      ],
+      [
+        "packing",
+        -2401.76
+      ],
+      [
+        "packing",
+        -2421.59
+      ],
+      [
+        "packing",
+        -2441.41
+      ],
+      [
+        "packing",
+        -2461.24
+      ],
+      [
+        "packing",
+        -2481.06
+      ],
+      [
+        "packing",
+        -2500.88
+      ],
+      [
+        "packing",
+        -2520.71
+      ],
+      [
+        "packing",
+        -2540.53
+      ],
+      [
+        "packing",
+        -2560.35
+      ],
+      [
+        "packing",
+        -2580.18
+      ],
+      [
+        "packing",
+        -2600.0
+      ]
+    ]
+  },
+  "events": [
+    {
+      "time_s": 2.828,
+      "event": "arrived",
+      "product": "B001"
+    },
+    {
+      "time_s": 4.875,
+      "event": "request",
+      "product": "B001",
+      "test": "seal",
+      "request": 1
+    },
+    {
+      "time_s": 4.891,
+      "event": "result",
+      "product": "B001",
+      "test": "seal",
+      "request": 1,
+      "seal": "PRESENT",
+      "edge_support": 0.576,
+      "blue_coverage": 1.0,
+      "radius_px_at_320": 108
+    },
+    {
+      "time_s": 4.891,
+      "event": "test_engage",
+      "product": "B001"
+    },
+    {
+      "time_s": 5.719,
+      "event": "test_retract",
+      "product": "B001"
+    },
+    {
+      "time_s": 5.719,
+      "event": "request",
+      "product": "B001",
+      "test": "vibration",
+      "request": 2
+    },
+    {
+      "time_s": 5.719,
+      "event": "result",
+      "product": "B001",
+      "test": "vibration",
+      "request": 2,
+      "index": 0.42
+    },
+    {
+      "time_s": 5.719,
+      "event": "release",
+      "product": "B001",
+      "decision": "OK"
+    },
+    {
+      "time_s": 7.625,
+      "event": "placed",
+      "product": "B001",
+      "decision": "OK"
+    },
+    {
+      "time_s": 7.625,
+      "event": "transport",
+      "product": null,
+      "transport_state": "REQUESTED",
+      "transport_request": 1,
+      "transport_product": "B001",
+      "location": "STANDBY",
+      "docked": false,
+      "loaded": false,
+      "departure_permitted": false
+    },
+    {
+      "time_s": 7.625,
+      "event": "transport",
+      "product": null,
+      "transport_state": "DOCKING",
+      "transport_request": 1,
+      "transport_product": "B001",
+      "location": "STANDBY",
+      "docked": false,
+      "loaded": false,
+      "departure_permitted": false
+    },
+    {
+      "time_s": 10.406,
+      "event": "transport",
+      "product": null,
+      "transport_state": "DOCKED",
+      "transport_request": 1,
+      "transport_product": "B001",
+      "location": "DOCK",
+      "docked": true,
+      "loaded": false,
+      "departure_permitted": false
+    },
+    {
+      "time_s": 10.406,
+      "event": "transport",
+      "product": null,
+      "transport_state": "LOADING",
+      "transport_request": 1,
+      "transport_product": "B001",
+      "location": "DOCK",
+      "docked": true,
+      "loaded": false,
+      "departure_permitted": false
+    },
+    {
+      "time_s": 13.047,
+      "event": "transport",
+      "product": null,
+      "transport_state": "LOADED",
+      "transport_request": 1,
+      "transport_product": "B001",
+      "location": "DOCK",
+      "docked": true,
+      "loaded": true,
+      "departure_permitted": false
+    },
+    {
+      "time_s": 13.219,
+      "event": "transport",
+      "product": null,
+      "transport_state": "IN_TRANSIT",
+      "transport_request": 1,
+      "transport_product": "B001",
+      "location": "DOCK",
+      "docked": true,
+      "loaded": true,
+      "departure_permitted": true
+    },
+    {
+      "time_s": 17.11,
+      "event": "transport",
+      "product": null,
+      "transport_state": "DELIVERED",
+      "transport_request": 1,
+      "transport_product": "B001",
+      "location": "PACK",
+      "docked": false,
+      "loaded": true,
+      "departure_permitted": false
+    },
+    {
+      "time_s": 17.516,
+      "event": "arrived",
+      "product": "B002"
+    },
+    {
+      "time_s": 19.531,
+      "event": "request",
+      "product": "B002",
+      "test": "seal",
+      "request": 3
+    },
+    {
+      "time_s": 19.531,
+      "event": "result",
+      "product": "B002",
+      "test": "seal",
+      "request": 3,
+      "seal": "MISSING",
+      "edge_support": 0.576,
+      "blue_coverage": 0.0,
+      "radius_px_at_320": 108
+    },
+    {
+      "time_s": 19.531,
+      "event": "release",
+      "product": "B002",
+      "decision": "SEAL_NG"
+    },
+    {
+      "time_s": 21.594,
+      "event": "placed",
+      "product": "B002",
+      "decision": "SEAL_NG"
+    },
+    {
+      "time_s": 22.078,
+      "event": "arrived",
+      "product": "B003"
+    },
+    {
+      "time_s": 24.141,
+      "event": "request",
+      "product": "B003",
+      "test": "seal",
+      "request": 4
+    },
+    {
+      "time_s": 24.141,
+      "event": "result",
+      "product": "B003",
+      "test": "seal",
+      "request": 4,
+      "seal": "PRESENT",
+      "edge_support": 0.576,
+      "blue_coverage": 1.0,
+      "radius_px_at_320": 108
+    },
+    {
+      "time_s": 24.141,
+      "event": "test_engage",
+      "product": "B003"
+    },
+    {
+      "time_s": 24.938,
+      "event": "test_retract",
+      "product": "B003"
+    },
+    {
+      "time_s": 24.938,
+      "event": "request",
+      "product": "B003",
+      "test": "vibration",
+      "request": 5
+    },
+    {
+      "time_s": 29.938,
+      "event": "hold",
+      "product": "B003",
+      "reason": "vibration response timeout",
+      "snapshot": {
+        "state": "HOLD",
+        "product": "B003",
+        "result": "PENDING",
+        "arrived": 3,
+        "ok": 1,
+        "ng": 1,
+        "hold": 1,
+        "seal_ng": 1,
+        "vib_ng": 0,
+        "stale_replies": 0,
+        "request_number": 5,
+        "transport_state": "DELIVERED",
+        "transport_product": "B001",
+        "transport_request": 1,
+        "transport_requests": 1,
+        "transport_completed": 1,
+        "location": "PACK",
+        "docked": false,
+        "loaded": true,
+        "departure_permitted": false
+      }
+    },
+    {
+      "time_s": 30.016,
+      "event": "retry_approved",
+      "product": "B003"
+    },
+    {
+      "time_s": 30.016,
+      "event": "test_engage",
+      "product": "B003"
+    },
+    {
+      "time_s": 30.781,
+      "event": "test_retract",
+      "product": "B003"
+    },
+    {
+      "time_s": 30.781,
+      "event": "request",
+      "product": "B003",
+      "test": "vibration",
+      "request": 6
+    },
+    {
+      "time_s": 30.781,
+      "event": "stale_ignored",
+      "product": "B003",
+      "received_request": 5,
+      "expected_request": 6,
+      "received_product": "B003"
+    },
+    {
+      "time_s": 30.781,
+      "event": "result",
+      "product": "B003",
+      "test": "vibration",
+      "request": 6,
+      "index": 1.34
+    },
+    {
+      "time_s": 30.781,
+      "event": "release",
+      "product": "B003",
+      "decision": "VIB_NG"
+    },
+    {
+      "time_s": 33.0,
+      "event": "placed",
+      "product": "B003",
+      "decision": "VIB_NG"
+    }
+  ]
+}

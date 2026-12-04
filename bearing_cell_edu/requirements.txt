@@ -1,0 +1,2 @@
+-r ../bearing_cell/requirements.txt
+Pillow==13.0.0

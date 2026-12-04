@@ -1,0 +1,4 @@
+# Tested with 64-bit Python 3.11 on Windows.
+numpy==2.4.6
+opencv-python-headless==5.1.0.95
+robodk==6.1.0
